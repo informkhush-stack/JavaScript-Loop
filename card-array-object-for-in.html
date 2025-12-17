@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card {
+            height: 30vh;
+            width: 70%;
+        }
+
+        .prod-img {
+            height: 30vh;
+            width: 20%;
+            float: left;
+        }
+
+        .prod-detail {
+            height: 30vh;
+            width: 59%;
+            float: left;
+
+
+        }
+
+        .prod-price {
+            height: 30vh;
+            width: 20%;
+            float: right;
+
+        }
+
+        .prod-img img {
+            height: 60%;
+            width: 60%;
+            margin: 30px 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+</body>
+
+<script>
+    const products = [
+        {
+            "id": 1,
+            "productName": "Apple iPhone 16 (Black, 128 GB)",
+            "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/n/q/h/-original-imahgfmzjj8gtqbc.jpeg?q=70",
+            "price": " ₹69,900",
+            "offer": "Upto ₹57,400 Off on Exchange",
+            "offer2": "Bank Offer",
+            "productDetail": "15.49 cm (6.1 inch) Super Retina XDR Display",
+            "productDetail2": "48MP + 12MP | 12MP Front Camera  A18 Chip, 6 Core Processor Processor"
+        },
+        {
+            "id": 2,
+            "productName": "Apple iPhone 16 (Black, 128 GB)",
+            "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/o/l/2/-original-imahgfmzvanpgncf.jpeg?q=70",
+            "price": " ₹69,900",
+            "offer": "Upto ₹57,400 Off on Exchange",
+            "offer2": "Bank Offer",
+            "productDetail": "15.49 cm (6.1 inch) Super Retina XDR Display",
+            "productDetail2": "48MP + 12MP | 12MP Front Camera  A18 Chip, 6 Core Processor Processor"
+        },
+        {
+            "id": 2,
+            "productName": "Apple iPhone 16 (Black, 128 GB)",
+            "image": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/m/o/b/-original-imaghx9qkugtbfrn.jpeg?q=70",
+            "price": " ₹69,900",
+            "offer": "Upto ₹57,400 Off on Exchange",
+            "offer2": "Bank Offer",
+            "productDetail": "15.49 cm (6.1 inch) Super Retina XDR Display",
+            "productDetail2": "48MP + 12MP | 12MP Front Camera  A18 Chip, 6 Core Processor Processor"
+        }
+    ]
+
+
+    for (product in products) {
+        document.write(`<div class="card">
+        <div class="prod-img"><img
+                src="${products[product].image}"
+                alt="sample"></div>
+        <div class="prod-detail"> <ul><li><b>${products[product].productName}  </b></li>
+          
+            
+      <li>  ${products[product].productDetail}</li>
+       <li>     ${products[product].productDetail2}</li>
+</ul>
+               </div>
+        <div class="prod-price">
+            <ul><li><b>  ${products[product].price}</b></li>
+            
+           <li> ${products[product].offer}</li>
+           <li> ${products[product].offer2}</li>
+            </ul>
+        </div> 
+    </div><hr>`)
+    }
+
+</script>
+
+</html>

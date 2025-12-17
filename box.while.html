@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .box {
+            height: 200px;
+            width: 200px;
+            border: 3px solid;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="row">
+
+
+        <script>
+        const tech=['HTML','CSS','JavaSricpt','React','Node'];
+        const bgcolor=['red','yellow','green','pink','purple'];
+
+
+            let box = 1;
+
+            while (box <= 5) {
+                document.write(`<div class="box"  style="background-color:${bgcolor[box-1]};" >
+                     <h1>${box}</h1>
+                     <h2>${tech[box-1]}</h2>
+
+                    </div>`);
+                box++;
+            }
+        </script>
+    </div>
+</body>
+
+</html>
